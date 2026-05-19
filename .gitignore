@@ -1,0 +1,5 @@
+# Derived / build artifacts — rebuildable, never committed (SCHEMA.md §12)
+/.qmd/
+
+# Editor / workspace state
+/.obsidian/
